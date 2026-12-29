@@ -2,6 +2,17 @@
 
 在 macOS 菜单栏查看 Codex、Claude 和 Copilot 会话进度，接收授权提醒。
 
+**[下载 macOS 通用版（DMG）](https://github.com/fangzhou0511/AIWatch/releases/latest/download/AIWatch-macOS-Universal.dmg)** · [版本说明与 SHA-256](https://github.com/fangzhou0511/AIWatch/releases/latest)
+
+支持 Apple 芯片和 Intel Mac，需 macOS 14.0 或更高版本。打开 DMG，将「AIWatch」拖到 Applications，然后从「应用程序」启动。
+
+<details>
+<summary>首次打开提示无法验证开发者？</summary>
+
+此版本使用本地临时签名，未经 Apple 公证。请先核对来源和下载文件的 SHA-256。确认可信后，可按 [Apple 官方说明](https://support.apple.com/zh-cn/102445) 在「系统设置 → 隐私与安全性」中选择「仍要打开」。
+
+</details>
+
 <p align="center">
   <img src="docs/images/overview.png" alt="AIWatch · 浅色面板" width="315">
   <img src="docs/images/detail.png" alt="AIWatch · 深色面板" width="315">
