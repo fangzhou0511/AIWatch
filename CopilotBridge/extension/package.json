@@ -1,0 +1,1 @@
+{"name":"aiwatch-session","publisher":"local-aiwatch","displayName":"AI Watch · Copilot","description":"Open existing local chat sessions selected from AI Watch.","version":"1.0.0","engines":{"vscode":"^1.106.0"},"activationEvents":["onStartupFinished"],"main":"./extension.js","extensionKind":["ui"],"capabilities":{"untrustedWorkspaces":{"supported":false}}}
